@@ -1,0 +1,5 @@
+![download](https://github.com/Aquinosatoshi/Satoshi/assets/162364480/bae0ef6a-03e2-4d70-8b33-a27fbd42a805)
+![Jimmy Peters](https://github.com/Aquinosatoshi/Satoshi/assets/162364480/df749e49-897d-4576-835c-4870be186bed)
+![NEWS-PA-VA_IN 1987_05_11_0002](https://github.com/Aquinosatoshi/Satoshi/assets/162364480/b63ee0fb-4b9f-4141-a603-9d7346a0babd)
+![Screenshot_27-4-2024_22101_www instagram com](https://github.com/Aquinosatoshi/Satoshi/assets/162364480/d984e1f0-e892-4bea-9ead-696adca78a7a)
+![Screenshot_20240318_222535_COIN](https://github.com/Aquinosatoshi/Satoshi/assets/162364480/ee9a4ed0-8c93-4605-9d1f-7f83e7c8cff2)
