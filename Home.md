@@ -1,0 +1,15 @@
+Welcome to the Satoshi wiki!
+![Screenshot 2024-06-13 at 07-19-08 Paul Anthony Aquino v  Joseph Biden Jr (2 24-cv-03538) California Central District Court](https://github.com/Aquinosatoshi/Satoshi/assets/162364480/47bf6cfe-24b4-40cf-b6e2-37db68b5805a)
+[6_12_2024, 7_31_47 PM - Audio - Untitled video.webm](https://github.com/Aquinosatoshi/Satoshi/assets/162364480/04d83aaf-388d-4515-98f0-f42d6d3435f9)
+![SalinasChinatownb6a8383f731fa80e48dadb3cc5ca7886](https://github.com/Aquinosatoshi/Satoshi/assets/162364480/2bd30d5c-27f4-4eea-aa61-66abf27bbf80)
+![1892](https://github.com/Aquinosatoshi/Satoshi/assets/162364480/70a417f6-5a7e-4d9d-9629-1314c2c0e999)
+![United_States_Declaration_of_Independence](https://github.com/Aquinosatoshi/Satoshi/assets/162364480/f0485ba1-8616-4774-a497-651fbd712a36)
+![R](https://github.com/Aquinosatoshi/Satoshi/assets/162364480/0b9b0357-e734-46ae-9a0e-243ac154e0bc)
+![lf](https://github.com/Aquinosatoshi/Satoshi/assets/162364480/d0390619-75c7-4e2a-9860-5f0254facb1e)
+![Salinas-City-CA-1875-sm-1080x864](https://github.com/Aquinosatoshi/Satoshi/assets/162364480/f42b1632-d532-40eb-a676-61ef3f44e489)
+![th](https://github.com/Aquinosatoshi/Satoshi/assets/162364480/b166b297-3040-4528-9117-6f9ea30019b6)
+![Chinatown Logo](https://github.com/Aquinosatoshi/Satoshi/assets/162364480/b9f2ccfe-8c88-460a-a52d-edf3de75ad5a)
+![IMG_20240309_214009_018](https://github.com/Aquinosatoshi/Satoshi/assets/162364480/bae56f3b-85c9-41db-a75b-9c56bb841e72)
+![IMG_20240308_140046_211 (1)](https://github.com/Aquinosatoshi/Satoshi/assets/162364480/0afd64cb-f967-496c-aaca-6f70a0bf5447)
+![IMG_20240308_140046_211](https://github.com/Aquinosatoshi/Satoshi/assets/162364480/864f5363-d8ea-498a-866c-629669412a34)
+
